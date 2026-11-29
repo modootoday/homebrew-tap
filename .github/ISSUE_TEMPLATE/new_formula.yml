@@ -1,0 +1,17 @@
+name: Request a modootoday Formula
+description: Request adding another official modootoday repository to this tap
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Upstream modootoday repository URL
+      placeholder: "https://github.com/modootoday/<repo>"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Release asset details
+      description: Confirm prebuilt macOS/Linux release tarballs and SHA-256 checksums are published.
+    validations:
+      required: true

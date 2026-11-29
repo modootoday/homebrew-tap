@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Report (Private)
+    url: https://github.com/modootoday/homebrew-tap/security/advisories/new
+    about: Report formula integrity or workflow security issues privately.
+  - name: modootoday Discussions
+    url: https://github.com/modootoday/homebrew-tap/discussions
+    about: Ask packaging questions or discuss tap support.
