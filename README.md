@@ -41,7 +41,7 @@ brew upgrade arks specfold
 
 | Formula | Binaries | Version | Platforms | Description | Docs |
 |---------|----------|---------|-----------|-------------|------|
-| [`arks`](Formula/arks.rb) | `arks` | `1.3.3` | macOS `arm64`, Linux `x86_64` / `arm64` | Native Rust Git-compatible revision CLI, daemon, forge client, and self-hosted server built for multi-session contention | [modootoday.github.io/arks](https://modootoday.github.io/arks/) |
+| [`arks`](Formula/arks.rb) | `arks` | `1.3.10` | macOS `arm64`, Linux `x86_64` / `arm64` | Native Rust Git-compatible revision CLI, daemon, forge client, and self-hosted server built for multi-session contention | [modootoday.github.io/arks](https://modootoday.github.io/arks/) |
 | [`specfold`](Formula/specfold.rb) | `spec`, `specfold` | `0.11.0` | macOS `arm64` / `x86_64`, Linux `x86_64` / `arm64` | Repository design, planning, and maintenance CLI built for humans and AI agents | [specfold.build](https://specfold.build) |
 
 > **Using Windows?** Install modootoday CLI tools via our official Windows Scoop bucket: [`modootoday/scoop-bucket`](https://github.com/modootoday/scoop-bucket).
