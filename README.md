@@ -27,6 +27,7 @@ Or install directly in a single command:
 
 ```bash
 brew install modootoday/tap/arks
+brew install modootoday/tap/arks@1   # 1.x GA LTS line (keg-only)
 brew install modootoday/tap/specfold
 ```
 
@@ -41,7 +42,8 @@ brew upgrade arks specfold
 
 | Formula | Binaries | Version | Platforms | Description | Docs |
 |---------|----------|---------|-----------|-------------|------|
-| [`arks`](Formula/arks.rb) | `arks` | `1.3.3` | macOS `arm64`, Linux `x86_64` / `arm64` | Native Rust Git-compatible revision CLI, daemon, forge client, and self-hosted server built for multi-session contention | [modootoday.github.io/arks](https://modootoday.github.io/arks/) |
+| [`arks`](Formula/arks.rb) | `arks` | `1.3.12` | macOS `arm64` / `x86_64`, Linux `x86_64` / `arm64` | Native Rust Git-compatible revision CLI, daemon, forge client, and self-hosted server (latest GA line) | [arks.build](https://arks.build/) |
+| [`arks@1`](Formula/arks@1.rb) | `arks` | `1.3.12` | macOS `arm64` / `x86_64`, Linux `x86_64` / `arm64` | Pinned `1.x` GA LTS maintenance line of `arks` (keg-only, coexists side-by-side with `arks`) | [arks.build](https://arks.build/) |
 | [`specfold`](Formula/specfold.rb) | `spec`, `specfold` | `0.11.0` | macOS `arm64` / `x86_64`, Linux `x86_64` / `arm64` | Repository design, planning, and maintenance CLI built for humans and AI agents | [specfold.build](https://specfold.build) |
 
 > **Using Windows?** Install modootoday CLI tools via our official Windows Scoop bucket: [`modootoday/scoop-bucket`](https://github.com/modootoday/scoop-bucket).
