@@ -1,28 +1,28 @@
 class Arks < Formula
   desc "Native Rust Git-compatible revision CLI, daemon, forge client, and self-hosted server"
   homepage "https://arks.build/"
-  version "2.0.0"
+  version "2.2.4"
   license any_of: ["Apache-2.0", "MIT"]
 
   on_macos do
     on_arm do
-      url "https://github.com/modootoday/arks/releases/download/v2.0.0/arks-aarch64-apple-darwin.tar.gz"
-      sha256 "42c21ec7e523cb697ed8c7eed2bb1fd62ca954af441a608545eee0a78ada53f7"
+      url "https://github.com/modootoday/arks/releases/download/v2.2.4/arks-aarch64-apple-darwin.tar.gz"
+      sha256 "b4b16220dd658cb6ed2d933e6ca4ad641a7998e5ba1624b698e7aef1d6b1105b"
     end
     on_intel do
-      url "https://github.com/modootoday/arks/releases/download/v2.0.0/arks-x86_64-apple-darwin.tar.gz"
-      sha256 "6f135aeb69c04c1d69a5e2d05b06bd9b58fcd8ec0ec4b0bb4689737a3816b64d"
+      url "https://github.com/modootoday/arks/releases/download/v2.2.4/arks-x86_64-apple-darwin.tar.gz"
+      sha256 "404e1b50a228be7e00437bd42e578b306048b79f17e29ed84ee8e153d12aece0"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/modootoday/arks/releases/download/v2.0.0/arks-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2a1588a331b104ac7ddf6c0aeadbb3a81ba09ee8673ee7d92718023254c02d6a"
+      url "https://github.com/modootoday/arks/releases/download/v2.2.4/arks-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3bbba91bfe332e6e1380b99a69ffcce85b674626c501347bd7034ed3042be5d1"
     end
     on_arm do
-      url "https://github.com/modootoday/arks/releases/download/v2.0.0/arks-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "de8e289d03cfc91987e546f1c5362f1211b975f65e6159f83b519c619e2ecd81"
+      url "https://github.com/modootoday/arks/releases/download/v2.2.4/arks-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "58d4786f94f6a386f255ef5b218f24b1c1ff8707feed4075e967e8f400819b30"
     end
   end
 
